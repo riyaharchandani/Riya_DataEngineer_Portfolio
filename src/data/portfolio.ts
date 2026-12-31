@@ -61,7 +61,7 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/riya-harchandani-09b5992b7",
   github: "https://github.com/riyaharchandani",
   resumePath: "\resume\RiyaHarchandani_DataEngineer_resume.pdf",
-  resumeFileName: "RiyaHarchandani_DataEngineer_resume.pdf",
+  resumeFileName: "RiyaHarchndani_DataEngineer_resume.pdf",
   photoPath: "/images/riya-profile.jpg",
   heroTech: [
     "Python",
