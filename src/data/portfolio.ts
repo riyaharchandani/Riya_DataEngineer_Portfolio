@@ -60,7 +60,7 @@ export const PROFILE = {
   phoneDisplay: "+91 7607296897",
   linkedin: "https://www.linkedin.com/in/riya-harchandani-09b5992b7",
   github: "https://github.com/riyaharchandani",
-  resumePath: "/resume/RiyaHarchandani_DataEngineer_resume.pdf",
+  resumePath: "\resume\RiyaHarchandani_DataEngineer_resume.pdf",
   resumeFileName: "RiyaHarchandani_DataEngineer_resume.pdf",
   photoPath: "/images/riya-profile.jpg",
   heroTech: [
@@ -114,12 +114,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     title: "Programming & Scripting",
     subtitle: "Core languages for automation, querying and backend logic.",
     icon: "code",
-    skills: [
-      "Python",
-      "SQL",
-      "Bash / Linux Shell Scripting",
-      "JavaScript (Node.js)",
-    ],
+    skills: ["Python", "SQL", "Bash / Linux Shell Scripting", "JavaScript"],
   },
   {
     id: "data-engineering",
@@ -144,7 +139,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       "PostgreSQL",
       "MySQL",
-      "MongoDB",
       "Data Warehousing Fundamentals",
       "Relational Databases",
       "NoSQL Databases",
